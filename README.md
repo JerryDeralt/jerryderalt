@@ -1,5 +1,5 @@
 # HI!!
-I'm Jerry/Linyue, a student interested in programming and engineering. This GitHub is where I share my web projects.
+I'm Jerry/Linyue, a student interested in programming and engineering.
 
 ## Projects
 - **[North of Nenana](https://www.roblox.com/games/76629906551567)**  
