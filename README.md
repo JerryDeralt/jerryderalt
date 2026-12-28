@@ -7,7 +7,7 @@ I'm Jerry/Linyue, a student interested in programming and engineering. This GitH
   *(Luau/Roblox)*
 
 - **["study environment analyzer"](https://github.com/JerryDeralt/study-environment-analyzer)**  
-  Investigating how the environment relates to my productivity by collecting environmental data (temperature and sound) and productivity data (computer use behaviors).  
+  A microcontroller project investigating how the environment relates to productivity.  
   *(ESP32, Python, MicroPython)*
 
 - **[Greenstamp](https://jerryderalt.github.io/greenstamp/)**  
