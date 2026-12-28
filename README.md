@@ -1,7 +1,7 @@
 # HI!!
 I'm Jerry/Linyue, a student interested in programming and engineering.
 
-## Projects
+## Web Projects
 - **[North of Nenana](https://www.roblox.com/games/76629906551567)**  
   A 3D social-deduction multiplayer set on a luxury train, with a technical focus on client-server architecture.  
   *(Luau/Roblox)*
